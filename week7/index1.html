@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Interactive Features</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div><img class="image" src="my logo.png "  alt=""></div>
+
+    <h1>Mini Interactive Features</h1>
+
+    <!-- Light/Dark Mode -->
+    <section>
+        <h2>🌞 Light / 🌙 Dark Mode</h2>
+        <button id="modeToggle">Switch to Dark Mode</button>
+    </section>
+
+    <!-- Counter -->
+    <section>
+        <h2>🔢 Counter</h2>
+        <p id="countDisplay">0</p>
+        <button id="incrementBtn">+1</button>
+        <button id="resetBtn">Reset</button>
+    </section>
+
+    <!-- FAQ Section -->
+    <section>
+        <h2>❓ FAQ</h2>
+        <div class="faq-item">
+            <button class="faq-question">What is MSSN?</button>
+            <p class="faq-answer hidden">Is a muslim student society of Nigeria.</p>
+        </div>
+        <div class="faq-item">
+            <button class="faq-question">What is most frequently asked question about mssn?</button>
+            <p class="faq-answer hidden">Is it only for hostelite.</p>
+        </div>
+        <div>
+            <button class="faq-question">What is Mssn mission?</button>
+            <p class="faq-answer hidden">To help muslim student in campus to balance their academics and spiritutal life.</p>
+        </div>
+    </section>
+
+    <!-- Dropdown Menu -->
+    <section>
+        <h2>📂 Dropdown Menu</h2>
+        <button id="dropdownBtn">Menu ▼</button>
+        <ul id="dropdownList" class="hidden">
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </section>
+
+    <!-- Tabbed Interface -->
+    <section>
+        <h2>📑 Tabs</h2>
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="tab1">Tab 1</button>
+            <button class="tab-btn" data-tab="tab2">Tab 2</button>
+            <button class="tab-btn" data-tab="tab3">Tab 3</button>
+        </div>
+        <div id="tab1" class="tab-content">Content for Tab 1</div>
+        <div id="tab2" class="tab-content hidden">Content for Tab 2</div>
+        <div id="tab3" class="tab-content hidden">Content for Tab 3</div>
+    </section>
+
+    <script src="script1.js"></script>
+</body>
+</html>
